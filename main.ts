@@ -1,14 +1,16 @@
-/* TOLLKEEPER — one original game pitch in exactly four lines:
-   Name, Hook, Core loop, Why replay. The replay hook is a shuffled
-   60-traveler deck, so every run deals the town's cast in a new order. */
+/* ECHO SHIFT — one original game pitch in exactly four lines:
+   Name, Hook, Core loop, Why replay. The replay hook is a ghost-self:
+   every run, yesterday's you replays your exact last run move for move
+   on a new floor layout, so the puzzle is always your own last solution
+   turned against you. A named mechanism, not a shuffled deck. */
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PITCH = [
-  "TOLLKEEPER",
-  "You run the only bridge into town, and every traveler pays in a secret — the only currency that rebuilds, bribes, or betrays.",
-  "In the first 30 seconds you wave a nervous smuggler through, pocket his secret, and spend it on the spot: raise the toll, lower the drawbridge, or blackmail the tax inspector queuing behind him.",
-  "Every run shuffles the 60-traveler deck — the runaway queen, the blackmailer, the tax inspector — so they arrive in a new order, your town ends up a different place, and yesterday's perfect toll is today's ruin.",
+  "ECHO SHIFT",
+  "You work the night shift in a records office where yesterday's you is still on the clock, replaying your exact last run move for move — and the only way to win is to outsmart yourself.",
+  "In the first 30 seconds you stamp one file, and your ghost-self stamps the same file at the same desk a beat behind you; you reroute the cart, hide the key, and set a trap your own route will walk into.",
+  "Every night your ghost replays your last run on a new floor layout, so the puzzle is always your own best solution turned against you — beat it, and tomorrow's ghost is smarter.",
 ].join("\n");
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
